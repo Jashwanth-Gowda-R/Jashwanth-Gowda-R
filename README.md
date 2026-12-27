@@ -88,7 +88,7 @@ I am an experienced Flutter software developer with 3 years of industry expertis
 <details>
  <summary>:zap: Recent GitHub Activity</summary>
  <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [akshaymarch7/devTinder-web](https://github.com/akshaymarch7/devTinder-web)
+1. ⭐ Starred [bbycroft/llm-viz](https://github.com/bbycroft/llm-viz)
 2. ⭐ Starred [akshaymarch7/devTinder](https://github.com/akshaymarch7/devTinder)
 3. ⭐ Starred [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
 4. ⭐ Starred [liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes)
@@ -97,7 +97,7 @@ I am an experienced Flutter software developer with 3 years of industry expertis
 
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Sunday, December 27th, 2026, 9:13:33 AM
+Last Updated: Sunday, December 27th, 2026, 4:28:19 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
  </details>
